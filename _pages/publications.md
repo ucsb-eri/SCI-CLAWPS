@@ -14,15 +14,17 @@ excerpt: "Here is a list of publications by the research group."
    
 ## In Review/Revision
 
-91) **Singer, M.B.**, *Quichimbo, E.A., Asfaw, D.T., *Gul, M.S.A., Michaelides, K. (In Review); Supercharged flood hazard potential fueled by compounding trends in climate and irrigation
+92) Ali, M., Michaelides, K., Singer, M.B. (In Review); Database of Surface Water Bodies across the Horn of Africa (SWaB-HoA)
 
-90) Kibler, C.L., Hall, L.S., Lambert, A.M., Searcy, A.J., Kisner, D., McMahon, C.A., Kui, L., Rohde, M.M., Roberts, D.A., Stella, J.C., **Singer, M.B.** (In Review); Remnant and restored woodlands serve as refugia for sensitive riparian bird species during extreme drought
+91) Kibler, C.L., Hall, L.S., Lambert, A.M., Searcy, A.J., Kisner, D., McMahon, C.A., Kui, L., Rohde, M.M., Roberts, D.A., Stella, J.C., **Singer, M.B.** (In Review); Remnant and restored woodlands serve as refugia for sensitive riparian bird species during extreme drought
 
-89) *Quichimbo, E.A., **Singer, M.B.**, Michaelides, K., Cuthbert, M.O. (In Review); DRYP 2.0: A regional model for simulating the water balance across an aridity gradient
+90) *Quichimbo, E.A., **Singer, M.B.**, Michaelides, K., Cuthbert, M.O. (In Review); DRYP 2.0: A regional model for simulating the water balance across an aridity gradient
 
-88) Kipkemoi, I., Michaelides, K., Rosolem, R., **Singer, M.B.** (In Revision); Impacts of rainfall temporal resolution and intensity on soil moisture dynamics and the water balance in drylands  
+89) Kipkemoi, I., Michaelides, K., Rosolem, R., **Singer, M.B.** (In Revision); Impacts of rainfall temporal resolution and intensity on soil moisture dynamics and the water balance in drylands  
 
 ## 2026
+
+88) **Singer, M.B.**, *Quichimbo, E.A., Asfaw, D.T., *Gul, M.S.A., Michaelides, K. (In Press); Supercharged flood hazard potential fueled by compounding trends in climate and irrigation, _Environmental Research Letters_, doi:[](), [<span style="color:red">pdf</span>]().
 
 87) *Quichimbo, E.A., **Singer, M.B.**, Michaelides, K., Rosolem, R., Cuthbert, M.O. (2026); The impact of model resolution on the water balance of a dryland basin, _Hydrological Processes_, doi:[10.1002/hyp.70733](https://onlinelibrary.wiley.com/doi/10.1002/hyp.70733), [<span style="color:red">pdf</span>](../assets/pdfs/publications/Quichimbo_etal_2026.pdf).
 
