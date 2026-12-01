@@ -9,7 +9,7 @@ header:
   cta_label: "<i class='fas fa-newspaper'></i> Latest News"
   cta_url: "/recent/"
   caption:
-excerpt: '<br /> **Research Group of [Michael Bliss Singer](https://singer.eri.ucsb.edu/people/singer/)**<br /> _Investigating climatic expressions near the surface of the Earth._<br /> <small><br /><a href="https://www.cardiff.ac.uk/water-research-institute">Water Research Institute</a> | <a href="https://www.cardiff.ac.uk/earth-environmental-sciences">Department of Earth & Environmental Sciences</a> |  <a href="https://www.cardiff.ac.uk">Cardiff University</a><br />'
+excerpt: '<br /> **Research Group of [Michael Bliss Singer](https://singer.eri.ucsb.edu/people/singer/)**<br /> _Investigating climatic expressions near the surface of the Earth._<br /> <small><br /><a href="https://www.cardiff.ac.uk/earth-environmental-sciences">Dept of Earth & Environmental Sciences</a> | <a href="https://www.cardiff.ac.uk/water-research-institute">Water Research Institute</a> | <a href="https://www.cardiff.ac.uk">Cardiff University</a><br />'
 
 feature_row:
   - image_path: ./assets/images/IMG_20180615_182345.jpg
