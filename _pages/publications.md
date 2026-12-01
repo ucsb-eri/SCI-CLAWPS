@@ -14,7 +14,7 @@ excerpt: "Here is a list of publications by the research group."
    
 ## In Review/Revision
 
-92) Ali, M., Michaelides, K., Singer, M.B. (In Review); Database of Surface Water Bodies across the Horn of Africa (SWaB-HoA)
+92) Ali, M., Michaelides, K., **Singer, M.B.** (In Review); Database of Surface Water Bodies across the Horn of Africa (SWaB-HoA)
 
 91) Kibler, C.L., Hall, L.S., Lambert, A.M., Searcy, A.J., Kisner, D., McMahon, C.A., Kui, L., Rohde, M.M., Roberts, D.A., Stella, J.C., **Singer, M.B.** (In Review); Remnant and restored woodlands serve as refugia for sensitive riparian bird species during extreme drought
 
