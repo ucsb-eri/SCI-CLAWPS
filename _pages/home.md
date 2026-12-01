@@ -9,7 +9,7 @@ header:
   cta_label: "<i class='fas fa-newspaper'></i> Latest News"
   cta_url: "/recent/"
   caption:
-excerpt: '<br /> **Research Group of [Michael Bliss Singer](https://singer.eri.ucsb.edu/people/singer/)**<br /> _Investigating climatic expressions near the surface of the Earth._<br /> <small><br /><a href="https://www.cardiff.ac.uk/water-research-institute">Water Research Institute</a> | <a href="https://www.cardiff.ac.uk/earth-environmental-sciences">School of Earth & Environmental Sciences</a> |  <a href="https://www.cardiff.ac.uk">Cardiff University</a><br /> <a href="http://eri.ucsb.edu">Earth Research Institute</a> | <a href="http://www.ucsb.edu">UCSB</a></small><br />'
+excerpt: '<br /> **Research Group of [Michael Bliss Singer](https://singer.eri.ucsb.edu/people/singer/)**<br /> _Investigating climatic expressions near the surface of the Earth._<br /> <small><br /><a href="https://www.cardiff.ac.uk/water-research-institute">Water Research Institute</a> | <a href="https://www.cardiff.ac.uk/earth-environmental-sciences">Department of Earth & Environmental Sciences</a> |  <a href="https://www.cardiff.ac.uk">Cardiff University</a><br />'
 
 feature_row:
   - image_path: ./assets/images/IMG_20180615_182345.jpg
@@ -27,7 +27,7 @@ feature_row:
 github:
   - excerpt: '{::nomarkdown}<iframe style="display: inline-block;" src="https://ghbtns.com/github-btn.html?user=mmistakes&repo=minimal-mistakes&type=star&count=true&size=large" frameborder="0" scrolling="0" width="160px" height="30px"></iframe> <iframe style="display: inline-block;" src="https://ghbtns.com/github-btn.html?user=mmistakes&repo=minimal-mistakes&type=fork&count=true&size=large" frameborder="0" scrolling="0" width="158px" height="30px"></iframe>{:/nomarkdown}'
 intro:
-  - excerpt: 'Follow our research &nbsp; [<i class="fab fa-twitter"></i> @_blissville](https://twitter.com/_blissville){: .btn .btn--twitter}'
+
 ---
 
 {% include feature_row id="hiring_now" type="center" %}

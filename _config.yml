@@ -56,7 +56,7 @@ yandex_site_verification :
 
 # Social Sharing
 twitter:
-  username               : _blissville
+  username               : 
 facebook:
   username               : 
   app_id                 :
@@ -80,7 +80,7 @@ analytics:
 author:
   name             : "Michael Singer"
   avatar           : "/assets/images/people/Singer.jpg"
-  bio              : "Deputy Director of the Water Research Institute & Professor in the School of Earth & Ocean Sciences at Cardiff University; Researcher in the Earth Research Institute, UC Santa Barbara"
+  bio              : "Deputy Director of the Water Research Institute & Professor in the Department of Earth & Environmental Sciences at Cardiff University"
   location         : "Cardiff, UK"
   email            : "bliss@eri.ucsb.edu"
   cv               : "/assets/files/Singer_CV.pdf" 
@@ -96,13 +96,13 @@ author:
   keybase          :
   instagram        :
   lastfm           :
-  linkedin         : 
+  linkedin         : "michael-singer-632534194"
   pinterest        :
   soundcloud       :
   stackoverflow    : # "123456/username" (the last part of your profile url, e.g. http://stackoverflow.com/users/123456/username)
   steam            :
   tumblr           :
-  twitter          : "_blissville"
+  twitter          : 
   vine             :
   weibo            :
   xing             :
