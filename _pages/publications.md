@@ -24,9 +24,9 @@ excerpt: "Here is a list of publications by the research group."
 
 ## 2026
 
-88) **Singer, M.B.**, *Quichimbo, E.A., Asfaw, D.T., *Gul, M.S.A., Michaelides, K. (2026); Supercharged flood hazard potential fueled by compounding trends in climate and irrigation, _Environmental Research Letters_, 23:234009, doi:[10.1088/1748-9326/aec0b7](https://iopscience.iop.org/article/10.1088/1748-9326/aec0b7), [<span style="color:red">pdf</span>](../assets/pdfs/publications/Singer_etal_2026b.pdf).
+88) **Singer, M.B.**, *Quichimbo, E.A., Asfaw, D.T., *Gul, M.S.A., Michaelides, K. (2026); Supercharged flood hazard potential fueled by compounding trends in climate and irrigation, _Environmental Research Letters_, 21(23):234009, doi:[10.1088/1748-9326/aec0b7](https://iopscience.iop.org/article/10.1088/1748-9326/aec0b7), [<span style="color:red">pdf</span>](../assets/pdfs/publications/Singer_etal_2026b.pdf).
 
-87) *Quichimbo, E.A., **Singer, M.B.**, Michaelides, K., Rosolem, R., Cuthbert, M.O. (2026); The impact of model resolution on the water balance of a dryland basin, _Hydrological Processes_, 40(10), doi:[10.1002/hyp.70733](https://onlinelibrary.wiley.com/doi/10.1002/hyp.70733), [<span style="color:red">pdf</span>](../assets/pdfs/publications/Quichimbo_etal_2026.pdf).
+87) *Quichimbo, E.A., **Singer, M.B.**, Michaelides, K., Rosolem, R., Cuthbert, M.O. (2026); The impact of model resolution on the water balance of a dryland basin, _Hydrological Processes_, 40(10):e70733, doi:[10.1002/hyp.70733](https://onlinelibrary.wiley.com/doi/10.1002/hyp.70733), [<span style="color:red">pdf</span>](../assets/pdfs/publications/Quichimbo_etal_2026.pdf).
 
 86) **Singer, M.B.**, Stella, J.C., Roberts, D.A., Caylor, K. (2026), Examining Dynamic Ecohydrology in Dryland Riparian Forests, In _Routledge Handbook of Terrestrial Ecohydrology_, eds. Wilcox, Asbjornsen, Creed, Wang, Smettem, pp.319–330, doi:[10.4324/9781003383918](https://www.taylorfrancis.com/chapters/oa-edit/10.4324/9781003383918-29/examining-dynamic-ecohydrology-dryland-riparian-forests-michael-singer-john-stella-dar-roberts-kelly-caylor?context=ubx&refId=06dd80b6-ca48-4cea-bf3e-9764b23f8b99), [<span style="color:red">pdf</span>](../assets/pdfs/publications/Singer_etal_2026.pdf). 	
 
